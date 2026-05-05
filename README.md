@@ -7,3 +7,11 @@ This project demonstrates backend–frontend integration with clear project stru
 ---
 
 ## 📂 Project Structure
+SmartShopping/
+│
+├── server.js          # Express backend server
+├── public/
+│   └── index.html     # Frontend UI
+├── package.json       # Project dependencies
+├── package-lock.json  # Dependency lock file
+└── .gitignore         # Ignored files (node_modules, etc.)
