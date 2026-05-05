@@ -1,2 +1,9 @@
-# smart-shopping-list-and-budget-tracker
-SmartShopping is a simple web application built using Node.js and Express.js that serves a static frontend. It demonstrates basic server setup, routing, and static file handling.
+
+# 🛒 Smart Shopping Tracker
+
+A Node.js + Express web application to manage shopping lists and track budgets.  
+This project demonstrates backend–frontend integration with clear project structure, suitable for academic submission and demos.
+
+---
+
+## 📂 Project Structure
